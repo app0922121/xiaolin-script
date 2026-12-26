@@ -30,6 +30,7 @@ python3 scripts/check_script.py 稿子.md --minutes 8
 | `references/techniques.md` | 十个手法，正反例均为原创 |
 | `references/teardown.md` | 10 条公开视频的结构拆解 |
 | `scripts/check_script.py` | 字数、口头禅、书面词等机械检查 |
+| `explainer.html` | 图文说明页：功能、六步逻辑、七种结构（下载后用浏览器打开） |
 
 ## 已知不足
 - 内部评测的评委都是 AI 模拟，不代表真人观众的反应。
