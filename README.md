@@ -19,7 +19,7 @@ git clone https://github.com/app0922121/xiaolin-script.git ~/.claude/skills/xiao
 
 单独检查稿子（只需 Python 3）：
 ```bash
-python3 scripts/check_script.py 稿子.md --minutes 8
+python3 scripts/check_script.py 稿子.md --minutes 8   # 或 --words 2700
 ```
 
 ## 里面有什么
@@ -30,6 +30,7 @@ python3 scripts/check_script.py 稿子.md --minutes 8
 | `references/techniques.md` | 十个手法，正反例均为原创 |
 | `references/teardown.md` | 10 条公开视频的结构拆解 |
 | `scripts/check_script.py` | 字数、口头禅、书面词等机械检查 |
+| `tests/` | 检查脚本的测试，改脚本后跑 `python3 -m unittest discover tests` |
 | `explainer.html` | 图文说明页：功能、六步逻辑、七种结构（下载后用浏览器打开） |
 
 ## 已知不足
@@ -39,4 +40,4 @@ python3 scripts/check_script.py 稿子.md --minutes 8
 - 2026-12-27 试过几个新版写法，有的更不像，有的更像但出了事实硬伤，都没过自定的标准，所以没有发布。
 - 初稿常常偏短；标了【待核】的内容，核实之前不要录。
 
-当前版本 v0.4.2（2026-12-26）
+当前版本 v0.4.2（2026-12-26；检查脚本和说明 2026-12-27 更新）
